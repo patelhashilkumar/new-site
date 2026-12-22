@@ -13,13 +13,13 @@
 <i>Bento grid services, a video showreel and 3D scenes, animated as you scroll.</i></p>
 
 <p align="center">
-  <a href="#-quickstart"><b>💻 Quickstart</b></a> |
-  <a href="#️-built-with"><b>🛠️ Built with</b></a>
+  <a href="#quickstart"><b>Quickstart</b></a> |
+  <a href="#built-with"><b>Built with</b></a>
 </p>
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 🛠️ Built with
+## Built with
 
 | Part | Tool |
 |---|---|
@@ -28,9 +28,9 @@
 | 3D and physics | Three.js, React Three Fiber, Drei, Rapier |
 | Routing | React Router |
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 💻 Quickstart
+## Quickstart
 
 ```bash
 git clone https://github.com/patelhashilkumar/new-site.git
@@ -41,9 +41,9 @@ npm run dev
 
 Open **http://localhost:5173**.
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 🗂️ Repository
+## Repository
 
 ```text
 src/App.jsx                 page layout and routes
@@ -53,8 +53,8 @@ src/ProofOfWork.jsx         video showreel
 frontend_architecture.txt   design notes
 ```
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 🔗 Related
+## Related
 
 The live site's code is [flo-studios](https://github.com/patelhashilkumar/flo-studios).
